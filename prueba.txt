@@ -1,0 +1,7 @@
+int x;
+
+void main() {
+    int numero;
+    numero = 10 + 5;
+    return;
+}

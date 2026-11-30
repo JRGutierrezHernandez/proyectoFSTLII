@@ -1,0 +1,6 @@
+
+int numero;
+
+void main() {
+    numero = 10 @ 5;
+}

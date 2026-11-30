@@ -1,0 +1,18 @@
+int suma, resta;
+int numero;
+float decimal;
+
+void prueba() {
+    numero = 10 / 2;
+    decimal = 5.5;
+
+    if (numero <= 10 || numero < 20) {
+        numero = numero + 1;
+    }
+
+    if (numero == 11 && !0) {
+        return;
+    }
+
+    mostrar("Prueba de cadenas");
+}

@@ -1,0 +1,17 @@
+
+int edad;
+float promedio;
+
+void main() {
+    int resultado;
+    resultado = 10 + 5 * 2;
+
+    if (edad >= 18 && promedio > 8.5) {
+        return;
+    }
+    else {
+        while (edad != 0) {
+            edad = edad - 1;
+        }
+    }
+}
